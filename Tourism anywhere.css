@@ -1,0 +1,188 @@
+
+body{
+    grid-template-columns: repeat(auto-fill,minmax(250px,1fr));
+    background-color: rgb(224, 238, 237);
+}
+header{
+    background-color: rgb(206, 206, 234);
+    height: 100px ;
+    width: 100%;
+}
+header {
+    text-align: center;
+    color: rgb(26, 7, 109);
+
+}
+
+h1{
+    padding-top: 10px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+
+    
+    
+}
+
+.box1{
+    margin-left: 30px;
+     border: 3px solid red;
+     width: 300px;
+     height: 550px;
+     border-radius: 10px;
+     background-color: rgb(168, 240, 240);
+}
+
+ .box1 img{
+    border-radius: 8px 8px 0px 0px;
+}
+
+.box1 h2{
+    text-align: center;
+    color: rgb(11, 14, 208);
+   /* margin-left: 100px; */
+}
+
+.box1 p{
+    text-align: justify;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.box1 h3{
+    margin-left: 15px;
+}
+
+.box1 ol{
+    margin-left: 50px;
+}
+
+
+.box2{
+    margin-left: 30px;
+     border: 3px solid red;
+     width: 300px;
+     height: 550px;
+     border-radius: 10px;
+     background-color: rgb(155, 235, 125) ;
+}
+
+ .box2 img{
+    border-radius: 8px 8px 0px 0px;
+    width: 300px;
+    height: 170px;
+}
+
+.box2 h2{
+    text-align: center;
+    color: rgb(11, 14, 208);
+   /* margin-left: 100px; */
+}
+
+.box2 p{
+    text-align: justify;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.box2 h3{
+    margin-left: 15px;
+}
+
+.box2 ol{
+    margin-left: 50px;
+}
+
+.box3{
+    margin-left: 30px;
+     border: 3px solid red;
+     width: 300px;
+     height: 550px;
+     border-radius: 10px;
+     background-color:rgb(197, 215, 116);
+}
+
+ .box3 img{
+    border-radius: 8px 8px 0px 0px;
+}
+
+.box3 h2{
+    text-align: center;
+    color: rgb(11, 14, 208);
+   /* margin-left: 100px; */
+}
+
+.box3 p{
+    text-align: justify;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.box3 h3{
+    margin-left: 15px;
+}
+
+.box3 ol{
+    margin-left: 50px;
+}
+
+.booking , button{
+    padding-left: 48%;
+    padding-right: 50%;
+}
+
+button{
+    color: brown;
+    background-color:rgb(230, 138, 85);
+    height: 50px;
+    width: 100px;
+    border-radius: 10px;
+   
+}
+button :hover{
+    color: rgb(22, 176, 42);
+    background-color:rgb(85, 230, 121);
+    height: 100px;
+    width: 200px;
+    border-radius: 10px;
+   
+}
+
+.contact{
+    
+    height: 100px;
+}
+.contact a{
+    padding: 20px;
+   font-size: 20px;
+}
+
+footer{
+
+    padding-top: 35px;
+    background-color: aquamarine;
+    height: 200px;
+    text-align: center;
+
+}
+
+h2{
+    
+    text-align: center;
+    /* position:sticky;
+    top:0; */
+    /* position: fixed;
+    top: 200px;
+    left: 300px;
+    /* bottom: 100px;
+    right: 100px; */ 
+
+    /* position: absolute;
+    top: 30px;
+    /* right: 30px; */
+    /* left: 30px;  */
+
+
+}
